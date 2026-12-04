@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+dist/
+packaging/flatpak/stage/
+packaging/flatpak/.flatpak-builder/
+.flatpak-builder/
+*.AppImage
+*.deb
+*.flatpak
+*.whl
