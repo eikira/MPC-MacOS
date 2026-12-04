@@ -3,7 +3,7 @@
 # (uses Python's tarfile, so it behaves the same on macOS and Linux)
 set -euo pipefail
 cd "$(dirname "$0")/.."
-VER=$(scripts/version.sh); mkdir -p dist
+VER=$(bash scripts/version.sh); mkdir -p dist
 python3 - "$VER" <<'PY'
 import sys
 import tarfile
