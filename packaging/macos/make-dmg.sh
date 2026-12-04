@@ -4,7 +4,7 @@
 #     NOTARY_PROFILE=my-profile packaging/macos/make-dmg.sh
 set -euo pipefail
 cd "$(dirname "$0")/../.."
-VER=$(scripts/version.sh)
+VER=$(bash scripts/version.sh)
 APP=build/dist-mac/MPC-macOS.app
 [ -d "$APP" ] || { echo "run packaging/macos/build-macos.sh first"; exit 1; }
 STAGE="$(mktemp -d)"
